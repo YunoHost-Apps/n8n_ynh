@@ -5,7 +5,7 @@ name = "n8n"
 description.en = "Workflow Automation Tool"
 description.fr = "Outil d'automatisation du flux de travail"
 
-version = "2.49.9~ynh1"
+version = "3.5.6~ynh1"
 
 maintainers = []
 
@@ -57,8 +57,8 @@ ram.runtime = "550M"
     [resources.sources]
 
     [resources.sources.main]
-    url = "https://github.com/n8n-io/n8n/archive/refs/tags/n8n@2.49.9.tar.gz"
-    sha256 = "039d8ad94525a6cd9e26c332b0cd0a0c5c49bf7abfd8e71ecb6447b518f05e1e"
+    url = "https://github.com/n8n-io/n8n/archive/refs/tags/n8n@3.5.6.tar.gz"
+    sha256 = "6f9051d9a2a4b5c0100724f4765bcbd0bc3051d0eb954b6abe883481f8932a33"
     autoupdate.strategy = "latest_github_release"
     autoupdate.version_regex = "^n8n@(.*)$"
     prefetch = false
